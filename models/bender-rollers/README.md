@@ -1,9 +1,6 @@
 # Bender rollers
 
-Workshop bender rollers for forming tube/rod: each roller carries three
-bearing slots; the bottom roller rides on 17 mm-ID / 47 mm-OD bearings and
-the top roller on a 57 mm OD brake-caliper-sized hub. Sized from the saved
-geometry comments in the source.
+Workshop bender rollers for forming tube/rod: each roller carries three bearing slots; the bottom roller rides on 17 mm-ID / 47 mm-OD bearings and the top roller on a 57 mm OD brake-caliper-sized hub. Sized from the saved geometry comments in the source.
 
 **Tags:** workshop, jigs
 

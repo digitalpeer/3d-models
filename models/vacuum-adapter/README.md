@@ -1,8 +1,6 @@
 # Vacuum tube adapter (parametric)
 
-Stepped adapter joining two vacuum/hose diameters: each side independently
-male or female with its own begin/end diameter and length, joined by a conical
-middle transition. Built from `air_adapter_para.scad` in the CNC project.
+Stepped adapter joining two vacuum/hose diameters: each side independently male or female with its own begin/end diameter and length, joined by a conical middle transition. Built from `air_adapter_para.scad` in the CNC project.
 
 **Tags:** vacuum, dust-collection, parametric
 

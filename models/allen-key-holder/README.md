@@ -1,8 +1,6 @@
 # Allen key holder
 
-Wall/tray organizer for hex keys. The `sizes` list at the top of the source
-selects which keys get slots (metric set shipped in the source; a commented
-standard/inch set is included).
+Wall/tray organizer for hex keys. The `sizes` list at the top of the source selects which keys get slots (metric set shipped in the source; a commented standard/inch set is included).
 
 **Tags:** organizer, workshop
 

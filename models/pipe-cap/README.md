@@ -1,7 +1,6 @@
 # Pipe cap (in-ground pipes)
 
-Cover/cap for in-ground yard pipes. Stepped cap (main skirt plus a top step)
-with a cavity sized to the pipe and cross-slits at the base.
+Cover/cap for in-ground yard pipes. Stepped cap (main skirt plus a top step) with a cavity sized to the pipe and cross-slits at the base.
 
 **Tags:** yard, pipes, parametric
 

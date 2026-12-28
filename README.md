@@ -29,13 +29,13 @@ generate them with `make stls`._
 
 | Preview | Model | Description | Tags |
 | --- | --- | --- | --- |
-| ![preview](models/allen-key-holder/preview.png) | [Allen key holder](models/allen-key-holder) | Wall/tray organizer for hex keys. The `sizes` list at the top of the source | organizer, workshop |
-| ![preview](models/bender-rollers/preview.png) | [Bender rollers](models/bender-rollers) | Workshop bender rollers for forming tube/rod: each roller carries three | workshop, jigs |
+| ![preview](models/allen-key-holder/preview.png) | [Allen key holder](models/allen-key-holder) | Wall/tray organizer for hex keys. The `sizes` list at the top of the source selects which keys get slots (metric set shipped in the source; a commented standard/inch set is included). | organizer, workshop |
+| ![preview](models/bender-rollers/preview.png) | [Bender rollers](models/bender-rollers) | Workshop bender rollers for forming tube/rod: each roller carries three bearing slots; the bottom roller rides on 17 mm-ID / 47 mm-OD bearings and the top roller on a 57 mm OD brake-caliper-sized hub. Sized from the saved geometry comments in the source. | workshop, jigs |
 | ![preview](models/drill-press-collar/preview.png) | [Drill press depth collar (WEN DP1050)](models/drill-press-collar) | Depth stop collar for the WEN DP1050 drill press quill (part DP1050-072), with a clamping arm and bolt hole. Parameters (outer/inner diameters, heights, slit width) are plain variables at the top of `collar.scad`. | workshop, drill-press |
-| ![preview](models/fan-grill/preview.png) | [Fan grill (parametric)](models/fan-grill) | Honeycomb fan grill: square frame sized for 40/60/80/120/140mm fans with | fan, cooling, parametric |
+| ![preview](models/fan-grill/preview.png) | [Fan grill (parametric)](models/fan-grill) | Honeycomb fan grill: square frame sized for 40/60/80/120/140mm fans with mounting holes, a honeycomb infill, and optional embossed text. From the CNC project misc/ (general-purpose part, user-approved). | fan, cooling, parametric |
 | ![preview](models/lithophane-box-frame/preview.png) | [Lithophane box frame](models/lithophane-box-frame) | Tilted standing frame/stand for a rectangular lithophane panel, with optional wire hole, hanging hole and USB-C cutout. Lithophane itself is generated separately (e.g. with LithoMaker) from a photo. | lithophane, photo, parametric |
-| ![preview](models/pipe-cap/preview.png) | [Pipe cap (in-ground pipes)](models/pipe-cap) | Cover/cap for in-ground yard pipes. Stepped cap (main skirt plus a top step) | yard, pipes, parametric |
-| ![preview](models/vacuum-adapter/preview.png) | [Vacuum tube adapter (parametric)](models/vacuum-adapter) | Stepped adapter joining two vacuum/hose diameters: each side independently | vacuum, dust-collection, parametric |
+| ![preview](models/pipe-cap/preview.png) | [Pipe cap (in-ground pipes)](models/pipe-cap) | Cover/cap for in-ground yard pipes. Stepped cap (main skirt plus a top step) with a cavity sized to the pipe and cross-slits at the base. | yard, pipes, parametric |
+| ![preview](models/vacuum-adapter/preview.png) | [Vacuum tube adapter (parametric)](models/vacuum-adapter) | Stepped adapter joining two vacuum/hose diameters: each side independently male or female with its own begin/end diameter and length, joined by a conical middle transition. Built from `air_adapter_para.scad` in the CNC project. | vacuum, dust-collection, parametric |
 
 ## Adding a new model
 
