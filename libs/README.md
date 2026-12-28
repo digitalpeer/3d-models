@@ -7,5 +7,5 @@ relying on any machine's `~/.local/share/OpenSCAD/libraries`.
 
 | library | author | license | used by |
 | --- | --- | --- | --- |
-| `stack_cylinders.scad` | Joshua Henderson | (personal) | pipe-cap, drill-press-collar |
+| `stack_cylinders.scad` | Joshua Henderson | (personal) | pipe-cap, drill-press-collar, vacuum-adapter |
 | `nutsnbolts/` | Johannes Kneer | GPL-3.0-or-later | drill-press-collar |
