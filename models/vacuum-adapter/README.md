@@ -23,4 +23,4 @@ the `wen-planar` build variant.
 
 ## Dependencies
 
-- `stack_cylinders.scad` (personal library, vendored in `libs/`, symlinked here)
+- `stack_cylinders.scad` (own code, vendored in `libs/`, symlinked here)

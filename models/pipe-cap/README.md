@@ -23,7 +23,7 @@ Cover/cap for in-ground yard pipes. Stepped cap (main skirt plus a top step) wit
 
 ## Dependencies
 
-- `stack_cylinders.scad` (personal library, vendored in `libs/`, symlinked into this directory)
+- `stack_cylinders.scad` (own code, vendored in `libs/`, symlinked into this directory)
 
 ## Print notes
 

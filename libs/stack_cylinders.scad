@@ -1,3 +1,4 @@
+// Own code by Joshua Henderson, CC-BY-SA 4.0 (see repo LICENSE).
 // radius, height(, radius2(, color))
 // All cylinders are to be stacked above each other (with
 // an additional spacing of fluff).
