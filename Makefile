@@ -9,7 +9,7 @@
 # STL/3MF build outputs are gitignored; preview.png files are committed.
 
 SHELL := /bin/bash
-MODELS := $(sort $(notdir $(wildcard models/*/)))
+MODELS := $(sort $(notdir $(patsubst %/,%,$(wildcard models/*/))))
 
 # Note: stl-<model> / preview-<model> are provided by the pattern rules below.
 # Do NOT list them in .PHONY: make 4.3 treats a phony-declared goal whose only
