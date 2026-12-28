@@ -34,6 +34,7 @@ generate them with `make stls`._
 | ![preview](models/drill-press-collar/preview.png) | [Drill press depth collar (WEN DP1050)](models/drill-press-collar) | Depth stop collar for the WEN DP1050 drill press quill (part DP1050-072), with a clamping arm and bolt hole. Parameters (outer/inner diameters, heights, slit width) are plain variables at the top of `collar.scad`. | workshop, drill-press |
 | ![preview](models/lithophane-box-frame/preview.png) | [Lithophane box frame](models/lithophane-box-frame) | Tilted standing frame/stand for a rectangular lithophane panel, with optional wire hole, hanging hole and USB-C cutout. Lithophane itself is generated separately (e.g. with LithoMaker) from a photo. | lithophane, photo, parametric |
 | ![preview](models/pipe-cap/preview.png) | [Pipe cap (in-ground pipes)](models/pipe-cap) | Cover/cap for in-ground yard pipes. Stepped cap (main skirt plus a top step) | yard, pipes, parametric |
+| ![preview](models/vacuum-adapter/preview.png) | [Vacuum tube adapter (parametric)](models/vacuum-adapter) | Stepped adapter joining two vacuum/hose diameters: each side independently | vacuum, dust-collection, parametric |
 
 ## Adding a new model
 

@@ -1,0 +1,15 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "WEN Planar Adapter": {
+            "a_begin_dia": "45",
+            "a_end_dia": "45",
+            "a_len": "40",
+            "a_male": "false",
+            "b_len": "30",
+            "b_male": "true",
+            "middle_len": "20",
+            "thick": "2.5"
+        }
+    }
+}
