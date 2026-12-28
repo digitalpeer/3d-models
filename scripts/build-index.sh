@@ -25,6 +25,7 @@ echo "- **GNU Make** — each model directory has a Makefile; the repo-root Make
 echo "- Preview PNGs are full F6 renders (\`--render\`). Stable 2021.01 may need a GL context headless:"
 echo "  \`make previews XVFB=\"xvfb-run -a\"\`."
 echo "- Some models need OpenSCAD libraries (e.g. BOSL2 for the allen-key holder) — see each model README."
+echo "- **Submodules** — \`libs/nutsnbolts/\` is a pinned git submodule (upstream GPL-3.0). Clone with \`git clone --recursive\`, or run \`git submodule update --init\` after cloning."
 echo
 echo "## Build and run"
 echo
@@ -73,6 +74,11 @@ echo "- Model \`README.md\`: \`# Title\` line, one pipe-free sentence (it become
 echo "- Source attribution: a header comment in the \`.scad\` saying what it is and where it came from; license/attribution for anything not written from scratch."
 echo "- Third-party dependencies (e.g. BOSL2): declare them in the model README under Dependencies; large libraries are not vendored."
 echo "- \`make index\`, review the regenerated gallery row, then commit source + Makefile + README + preview together."
+echo
+echo "## License"
+echo
+echo "Content authored in this repo (OpenSCAD sources, Makefiles, scripts, docs) is licensed CC-BY-SA 4.0 — see [LICENSE](LICENSE)." 
+echo "Third-party code keeps its own license: \`libs/nutsnbolts/\` is GPL-3.0-or-later, pulled in as a pinned git submodule."
 } > "$tmp"
 
 mv "$tmp" "$out"

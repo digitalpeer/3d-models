@@ -13,7 +13,7 @@ Depth stop collar for the WEN DP1050 drill press quill (part DP1050-072), with a
 ## Dependencies
 
 - `stack_cylinders.scad` (personal library, vendored in `libs/`, symlinked here)
-- `nutsnbolts/` (Johannes Kneer, GPL-3.0-or-later, vendored in `libs/`, symlinked here)
+- `nutsnbolts/` (Johannes Kneer, GPL-3.0-or-later; pinned git submodule in `libs/`, symlinked here)
 
 ## Print notes
 

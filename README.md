@@ -16,6 +16,7 @@ generate them with `make stls`._
 - Preview PNGs are full F6 renders (`--render`). Stable 2021.01 may need a GL context headless:
   `make previews XVFB="xvfb-run -a"`.
 - Some models need OpenSCAD libraries (e.g. BOSL2 for the allen-key holder) — see each model README.
+- **Submodules** — `libs/nutsnbolts/` is a pinned git submodule (upstream GPL-3.0). Clone with `git clone --recursive`, or run `git submodule update --init` after cloning.
 
 ## Build and run
 
@@ -52,3 +53,8 @@ Checklist before committing a new model directory:
 - Source attribution: a header comment in the `.scad` saying what it is and where it came from; license/attribution for anything not written from scratch.
 - Third-party dependencies (e.g. BOSL2): declare them in the model README under Dependencies; large libraries are not vendored.
 - `make index`, review the regenerated gallery row, then commit source + Makefile + README + preview together.
+
+## License
+
+Content authored in this repo (OpenSCAD sources, Makefiles, scripts, docs) is licensed CC-BY-SA 4.0 — see [LICENSE](LICENSE).
+Third-party code keeps its own license: `libs/nutsnbolts/` is GPL-3.0-or-later, pulled in as a pinned git submodule.
