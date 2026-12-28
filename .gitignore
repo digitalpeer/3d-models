@@ -1,0 +1,10 @@
+# Generated build output — never commit
+build/
+out/
+*.stl
+*.3mf
+*.gcode
+*.bgc
+
+# Local scratch (bambu projects, photos, etc.)
+local/
