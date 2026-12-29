@@ -1,8 +1,6 @@
 // Own code by Joshua Henderson, CC-BY-SA 4.0 (see repo LICENSE).
 // Pipe cap — cover for in-ground pipes (yard pipe caps).
 // Stepped cap with cross-slits at the base; dimensions in mm.
-// (Header previously read "Depth collar for WEN DP1050 drill press" —
-//  copy-paste error from the drill-press collar; corrected 2026-12-28.)
 
 include <stack_cylinders.scad>;
 
