@@ -1,4 +1,4 @@
-// Own code by Joshua Henderson, CC-BY-SA 4.0 (see repo LICENSE).
+// Code by Joshua Henderson, CC-BY-SA 4.0 (see repo LICENSE).
 // Pipe cap — cover for in-ground pipes (yard pipe caps).
 // Stepped cap with cross-slits at the base; dimensions in mm.
 

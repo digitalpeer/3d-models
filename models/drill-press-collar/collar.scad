@@ -1,4 +1,4 @@
-// Own code by Joshua Henderson, CC-BY-SA 4.0 (see repo LICENSE).
+// Code by Joshua Henderson, CC-BY-SA 4.0 (see repo LICENSE).
 // Depth collar for WEN DP1050 drill press (part DP1050-072)
 // https://wenproducts.com/products/dp1050-072-scale-collar-for-wen-dp1050
 

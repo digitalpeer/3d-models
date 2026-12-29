@@ -1,4 +1,4 @@
-// Own code by Joshua Henderson, CC-BY-SA 4.0 (see repo LICENSE).
+// Code by Joshua Henderson, CC-BY-SA 4.0 (see repo LICENSE).
 // smooth out cylinders
 $fa = 1;
 $fs = 0.5;
