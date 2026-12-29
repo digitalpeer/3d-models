@@ -36,15 +36,13 @@ difference() {
         stack_cylinders(sizes);
         
         // arm
-        color("blue") {
-            hull(){
-                large_cylinder_r = 28/2;
-                small_cylinder_r = 20/2;
-                translate([0,-od_r + large_cylinder_r,0]) 
-                    cylinder(r=large_cylinder_r,h=arm_height);
-                translate([arm_hole_center_x,arm_hole_center_y,0]) 
-                    cylinder(r=small_cylinder_r,h=arm_height);
-            }
+        hull(){
+            large_cylinder_r = 28/2;
+            small_cylinder_r = 20/2;
+            translate([0,-od_r + large_cylinder_r,0]) 
+                cylinder(r=large_cylinder_r,h=arm_height);
+            translate([arm_hole_center_x,arm_hole_center_y,0]) 
+                cylinder(r=small_cylinder_r,h=arm_height);
         }
         
         // fingers
