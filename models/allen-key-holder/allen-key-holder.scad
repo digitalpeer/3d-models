@@ -1,3 +1,4 @@
+// Own code by Joshua Henderson, CC-BY-SA 4.0 (see repo LICENSE).
 include <BOSL2/std.scad>
 
 // Set `sizes` to an array of sizes you want, in the order you want. 
