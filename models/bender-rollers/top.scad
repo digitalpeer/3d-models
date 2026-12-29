@@ -1,4 +1,5 @@
 // Code by Joshua Henderson, CC-BY-SA 4.0 (see repo LICENSE).
+include <stack_cylinders.scad>;
 // smooth out cylinders
 $fa = 1;
 $fs = 0.5;
@@ -21,19 +22,6 @@ sizes = [
     [ groove_r, groove_w ], 
     [ outer_r, (total_w/2)-(groove_w/2) ] 
 ];
-
-module stack_cylinders(size_vector, idx = 0) {
-    if (idx < len(size_vector)) {
-        radius = size_vector[idx][0];
-        height = size_vector[idx][1];
-
-        cylinder(r = radius, h = height + 0.01);
-
-        translate([0, 0, height - 0.01]) {
-            stack_cylinders(size_vector, idx + 1);
-        }
-    }
-}
 
 difference() {
     stack_cylinders(sizes);
