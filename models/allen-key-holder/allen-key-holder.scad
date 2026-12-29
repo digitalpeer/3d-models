@@ -59,20 +59,16 @@ spacing = 2;
 $fn=100;
 
 offsets = [for (i=0, a=0; i < len(sizes) ; a=a+sizes[i]+spacing, i=i+1)a];
-echo (offsets);
 
 difference()
 {
     hull()
     for (i=[0:len(sizes)-1]) {
-        echo(i);
         translate([offsets[i]+sizes[i]/2,0,0])
             cyl(h=height, d=sizes[i]+wall_width+clearance, chamfer=0.5, center=false);
     }
     for (i=[0:len(sizes)-1]) {
-        echo(i);
         translate([offsets[i]+sizes[i]/2,0,-0.5])
-            //cylinder(h=11, d=sizes[i], center=true);
             linear_extrude(height=height+1) rotate([0,0,angle]) hexagon(id=sizes[i]+clearance);
     }
 }
