@@ -8,7 +8,7 @@ thick = 1.1;
 // Mounting hole diameter
 hole_d = 4.3; 
 font_size = 20; 
-display_text = "rout";
+display_text = "fan";
 display_font = "Kings";
 grid_dia = 8;
 grid_wall = 0.45;
