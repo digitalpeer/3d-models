@@ -1,0 +1,20 @@
+{
+    "name" : "Studio",
+    "index" : 2000,
+    "show-in-gui" : true,
+    "description" : "Neutral product-render look: off-white background, steel-blue material, uniform front/back faces",
+
+    "colors" : {
+        "background" :         "#f4f5f7",
+        "axes-color" :         "#2b3440",
+        "opencsg-face-front" : "#7f94aa",
+        "opencsg-face-back" :  "#7f94aa",
+        "cgal-face-front" :    "#7f94aa",
+        "cgal-face-back" :     "#7f94aa",
+        "cgal-face-2d" :       "#7f94aa",
+        "cgal-edge-front" :    "#3d4a5c",
+        "cgal-edge-back" :     "#3d4a5c",
+        "cgal-edge-2d" :       "#3d4a5c",
+        "crosshair" :          "#8895a5"
+    }
+}

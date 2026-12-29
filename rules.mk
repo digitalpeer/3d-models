@@ -22,7 +22,9 @@ OPENSCAD ?= $(shell command -v openscad-nightly >/dev/null 2>&1 && echo openscad
 # exporting without a GL context — if that happens, set XVFB=xvfb-run -a.
 XVFB     ?=
 IMGSIZE  ?= 1600,1200
-COLORSCHEME ?= Cornfield
+# Custom "Studio" scheme (colorschemes/render/studio.json in this repo) when
+# installed into the user colorscheme dir; fall back to built-in Cornfield.
+COLORSCHEME ?= $(shell test -f $(HOME)/.config/OpenSCAD/color-schemes/render/studio.json && echo Studio || echo Cornfield)
 BUILD    := build
 
 # Multi-entry models: set SCADS := a.scad b.scad ... (instead of SCAD).

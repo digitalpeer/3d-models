@@ -14,7 +14,7 @@ MODELS := $(sort $(notdir $(patsubst %/,%,$(wildcard models/*/))))
 # Note: stl-<model> / preview-<model> are provided by the pattern rules below.
 # Do NOT list them in .PHONY: make 4.3 treats a phony-declared goal whose only
 # rule is a pattern rule as "Nothing to be done" and never runs the recipe.
-.PHONY: help list stls previews index new clean
+.PHONY: help list stls previews index new clean install-colorscheme
 
 .DEFAULT_GOAL := help
 
@@ -25,6 +25,7 @@ help:
 	@echo "make previews            render preview.png for every model"
 	@echo "make preview-<model>     render one preview"
 	@echo "make index               regenerate the README.md gallery"
+	@echo "make install-colorscheme install the Studio preview colorscheme"
 	@echo "make new NAME=<name>     scaffold a new model directory"
 	@echo "make clean               remove all build/ dirs"
 	@echo ""
@@ -44,6 +45,11 @@ previews:
 
 index:
 	@scripts/build-index.sh
+
+install-colorscheme:
+	@mkdir -p $(HOME)/.config/OpenSCAD/color-schemes/render
+	@cp colorschemes/render/studio.json $(HOME)/.config/OpenSCAD/color-schemes/render/
+	@echo "Installed Studio colorscheme; run 'make previews' to re-render previews."
 
 new:
 	@scripts/new-model.sh "$(NAME)"
