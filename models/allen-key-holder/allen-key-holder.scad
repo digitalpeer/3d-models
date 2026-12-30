@@ -41,7 +41,7 @@ sizes = [
 6.34];
 */
 
-// Rotatation for the hexagons [degrees]
+// Rotation for the hexagons [degrees]
 angle = 90;
 
 // Additional diameter for each hole [mm]

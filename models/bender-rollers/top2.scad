@@ -4,9 +4,9 @@ include <stack_cylinders.scad>;
 $fa = 1;
 $fs = 0.5;
 
-// Brake Caliper
-// outer diameter: 57
-// width: 
+// Bearing roller
+// bearing outer diameter (= bore): 57
+// width: 14mm x3
 
 inner_r = (57/2);
 outer_r = inner_r + 14;

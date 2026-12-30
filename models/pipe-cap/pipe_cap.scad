@@ -8,7 +8,7 @@ include <stack_cylinders.scad>;
 $fa = 1;
 $fs = 0.5;
 
-// z-fighting tolerance
+// Radial fit clearance: the bore is epsilon larger than the pipe OD
 epsilon = 0.15;
 
 out_d = 72.92;
