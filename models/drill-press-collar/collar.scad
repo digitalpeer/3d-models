@@ -51,28 +51,28 @@ difference() {
     }
 
     // inner cylinders
-    #cylinder(r = id_large_r, h = (height-id_small_height)*2, center = true);
-    #cylinder(r = id_small_r, h = (height+epsilon)*2, center = true);
+    cylinder(r = id_large_r, h = (height-id_small_height)*2, center = true);
+    cylinder(r = id_small_r, h = (height+epsilon)*2, center = true);
      
     // arm washer slot
     translate([arm_hole_center_x,arm_hole_center_y,arm_height]){
-        #cylinder(h=6, r=washer_r);
+        cylinder(h=6, r=washer_r);
     }
 
     // arm through hole
     translate([arm_hole_center_x,arm_hole_center_y,0]){
-        #cylinder(h=arm_height+2, r=id_bolt_hole_r);
+        cylinder(h=arm_height+2, r=id_bolt_hole_r);
     }
 
     // finger slit
     translate([-finger_slit_width/2,0,0]){
-        #cube([finger_slit_width, 50, height+0.1]);
+        cube([finger_slit_width, 50, height+0.1]);
     }
     
     // fingers through hole
     translate([-10,39.2,height/2]){
         rotate([90,0,90]){
-            #cylinder(h=20, r=id_bolt_hole_r);
+            cylinder(h=20, r=id_bolt_hole_r);
         }
     }
      
@@ -80,7 +80,7 @@ difference() {
     translate([5,39.2,height/2]){
         rotate([30,0,0]) {
             rotate([180,90,0]) {
-                #nutcatch_parallel("M6", clh=0.1);
+                nutcatch_parallel("M6", clh=0.1);
             }
         }
     }

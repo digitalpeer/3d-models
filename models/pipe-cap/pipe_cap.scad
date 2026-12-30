@@ -31,14 +31,14 @@ sizes_in = [
 difference() {
     
     stack_cylinders(sizes_out);
-    #stack_cylinders(sizes_in);
+    stack_cylinders(sizes_in);
     
     translate([-thick/2,-(out_d+thick*2)/2,bottom_height-thick]){
-        #cube([thick,out_d+thick*2,thick]);
+        cube([thick,out_d+thick*2,thick]);
     }
     
     rotate([0,0,90])
     translate([-thick/2,-(out_d+thick*2)/2,bottom_height-thick]){
-        #cube([thick,out_d+thick*2,thick]);
+        cube([thick,out_d+thick*2,thick]);
     }
 }
