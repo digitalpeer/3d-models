@@ -4,7 +4,7 @@ include <stack_cylinders.scad>;
 $fa = 1;
 $fs = 0.5;
 
-// Bearings 
+// Bearings
 // inner diameter: 17mm
 // outer diameter: 47
 // width: 14mm x3
@@ -18,10 +18,10 @@ total_w = 14*3;
 // [ radius, height ]
 // All cylinders are to be stacked above each other (with
 // an additional spacing of 1 unit).
-sizes = [ 
-    [ outer_r, (total_w/2)-(groove_w/2) ], 
-    [ groove_r, groove_w ], 
-    [ outer_r, (total_w/2)-(groove_w/2) ] 
+sizes = [
+    [ outer_r, (total_w/2)-(groove_w/2) ],
+    [ groove_r, groove_w ],
+    [ outer_r, (total_w/2)-(groove_w/2) ]
 ];
 
 difference() {

@@ -1,7 +1,7 @@
 // Code by Joshua Henderson, CC-BY-SA 4.0 (see repo LICENSE).
 include <BOSL2/std.scad>
 
-// Set `sizes` to an array of sizes you want, in the order you want. 
+// Set `sizes` to an array of sizes you want, in the order you want.
 
 // metric
 sizes = [1.5, 2, 2.5, 3, 4, 4.5, 5, 5.5, 6, 7, 8];
@@ -51,7 +51,7 @@ clearance = 0.25;
 height = 10;
 
 // Wall width [mm]
-wall_width=3;
+wall_width = 3;
 
 // Spacing between each hole [mm]
 spacing = 2;

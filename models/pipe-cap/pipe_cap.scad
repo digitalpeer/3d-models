@@ -13,9 +13,9 @@ epsilon = 0.15;
 
 out_d = 72.92;
 in_d = 61.80;
-bottom_height=30;
-top_height=8;
-thick=10;
+bottom_height = 30;
+top_height = 8;
+thick = 10;
 
 sizes_out = [
     [ out_d/2+thick, bottom_height ],
@@ -29,14 +29,14 @@ sizes_in = [
 ];
 
 difference() {
-    
+
     stack_cylinders(sizes_out);
     stack_cylinders(sizes_in);
-    
+
     translate([-thick/2,-(out_d+thick*2)/2,bottom_height-thick]){
         cube([thick,out_d+thick*2,thick]);
     }
-    
+
     rotate([0,0,90])
     translate([-thick/2,-(out_d+thick*2)/2,bottom_height-thick]){
         cube([thick,out_d+thick*2,thick]);

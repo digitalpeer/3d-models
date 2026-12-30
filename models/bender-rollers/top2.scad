@@ -15,10 +15,10 @@ groove_w = 8.6;
 total_w = 14*3;
 
 sizes = [
-    [ outer_r, (total_w/2)-(groove_w/2) ], 
-    [ groove_r + 5.3, 1.6, groove_r + 3.5], 
+    [ outer_r, (total_w/2)-(groove_w/2) ],
+    [ groove_r + 5.3, 1.6, groove_r + 3.5],
     [ groove_r, groove_w - 1.6],
-    [ outer_r, (total_w/2)-(groove_w/2) ] 
+    [ outer_r, (total_w/2)-(groove_w/2) ]
 ];
 
 // radius, height(, radius2)

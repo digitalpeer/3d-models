@@ -4,10 +4,10 @@ include <honeycomb-openscad/honeycomb.scad>
 /* [Settings] */
 fan_size = 60; // [140:140mm, 120:120mm, 80:80mm, 60:60mm, 40:40mm]
 // Thickness of grill
-thick = 1.1; 
+thick = 1.1;
 // Mounting hole diameter
-hole_d = 4.3; 
-font_size = 20; 
+hole_d = 4.3;
+font_size = 20;
 display_text = "fan";
 display_font = "Kings";
 grid_dia = 8;
@@ -34,15 +34,15 @@ module _fan_grill_frame()
 {
     difference() {
         cube(size = [fan_size,fan_size,thick]);
-        
+
         translate([(fan_size-fan_d)/2,(fan_size-fan_d)/2,0])
-            translate([fan_d/2,fan_d/2,0])        
-                cylinder(r=fan_d/2,h=thick);    
+            translate([fan_d/2,fan_d/2,0])
+                cylinder(r=fan_d/2,h=thick);
     }
-    
+
     linear_extrude(thick)
         honeycomb(fan_size, fan_size, grid_dia, grid_wall, whole_only=false);
-        
+
     translate([fan_size/2,fan_size/2,0])
         linear_extrude(thick+1)
             text(display_text, size = font_size, font = display_font, halign = "center", valign = "center");
@@ -53,7 +53,7 @@ module fan_grill_model()
     difference() {
 
         _fan_grill_frame();
-    
+
         translate([(fan_size-screw_distance)/2,(fan_size-screw_distance)/2,0])
             corner_holes(screw_distance,
                         screw_distance,
@@ -61,5 +61,5 @@ module fan_grill_model()
                         hole_d/2);
     }
 }
-        
+
 fan_grill_model();
