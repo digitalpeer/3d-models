@@ -24,6 +24,9 @@ finger_slit_width = 2;
 washer_r = 22/2;
 arm_hole_center_x = 45-(16/2);
 arm_hole_center_y = -13;
+finger_width = 8.2;   // X thickness of each finger tab
+finger_len = 22;       // reach of the fingers past the body, in +Y
+finger_hole_y = 39.2; // Y of the finger cross-bolt hole and nut pocket
 
 sizes = [
     [ od_r, height ]
@@ -46,8 +49,8 @@ difference() {
         }
 
         // fingers
-        translate([-8.2-1,id_large_r,0]) cube([8.2, 22, height]);
-        translate([1,id_large_r,0]) cube([8.2, 22, height]);
+        translate([-finger_slit_width/2 - finger_width, id_large_r, 0]) cube([finger_width, finger_len, height]);
+        translate([finger_slit_width/2, id_large_r, 0]) cube([finger_width, finger_len, height]);
     }
 
     // inner cylinders
@@ -69,15 +72,15 @@ difference() {
         cube([finger_slit_width, 50, height+0.1]);
     }
 
-    // fingers through hole
-    translate([-10,39.2,height/2]){
+    // fingers through hole (cylinder axis runs along X, spanning both fingers)
+    translate([-10, finger_hole_y, height/2]){
         rotate([90,0,90]){
             cylinder(h=20, r=id_bolt_hole_r);
         }
     }
 
     // fingers recessed nut
-    translate([5,39.2,height/2]){
+    translate([5, finger_hole_y, height/2]){
         rotate([30,0,0]) {
             rotate([180,90,0]) {
                 nutcatch_parallel("M6", clh=0.1);
