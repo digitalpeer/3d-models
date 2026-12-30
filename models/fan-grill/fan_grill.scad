@@ -18,8 +18,24 @@ module __Customizer_Limit__ () {}  // Hide following assignments from Customizer
 $fa = 1;
 $fs = 0.5;
 
-screw_distance = fan_size==140 ? 124.5 : fan_size==120 ? 105 : fan_size==80 ? 71.5 : fan_size==60 ? 50 : 32;
-fan_d = fan_size==140 ? 136 : fan_size==120 ? 116 : fan_size==80 ? 76 : fan_size==60 ? 56 : 36;
+// [fan_size, screw_distance, fan_d] for each supported fan size.
+fan_table = [
+    [140, 124.5, 136],
+    [120, 105, 116],
+    [80, 71.5, 76],
+    [60, 50, 56],
+    [40, 32, 36],
+];
+
+// Row matching fan_size; unknown sizes fall back to the 40 mm row
+// (same behavior as the original ternary chain's default).
+function fan_fit(size, fallback) =
+    let (hit = search(size, [for (row = fan_table) row[0]]))
+    len(hit) > 0 ? fan_table[hit[0]] : fallback;
+
+fit = fan_fit(fan_size, fan_table[4]);
+screw_distance = fit[1];
+fan_d = fit[2];
 
 // Creates holes at the 4 corners of the x,y square
 module corner_holes(x,y,thick,hole_r)
