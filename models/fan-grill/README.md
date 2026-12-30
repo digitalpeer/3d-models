@@ -1,6 +1,6 @@
 # Fan grill (parametric)
 
-Honeycomb fan grill: square frame sized for 40/60/80/120/140mm fans with mounting holes, a honeycomb infill, and optional embossed text. From the CNC project misc/ (general-purpose part, user-approved).
+Honeycomb fan grill: square frame sized for 40/60/80/120/140mm fans with mounting holes, a honeycomb infill, and optional embossed text.
 
 **Tags:** fan, cooling, parametric
 
